@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flying Toasters in your terminal - Miguel Abate</title>
+  <meta name="description" content="A small terminal screensaver in Rust: pixel-art toasters with flapping wings and slices of toast flying across a black screen.">
+  <link rel="canonical" href="https://miguelabate.com/flying-toasters-in-your-terminal/">
+  <link rel="alternate" type="application/rss+xml" title="Miguel Abate" href="/index.xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header">
+      <p class="site-name"><a href="/">Miguel Abate</a></p>
+      <nav aria-label="Primary">
+        <ul class="site-nav">
+          <li><a href="/about/">[ ABOUT ]</a></li>
+          <li><a href="/post/">[ POSTS ]</a></li>
+          <li><a href="/links/">[ LINKS ]</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="content">
+      <article>
+        <header class="post-header">
+          <h1 class="page-title">Flying Toasters in your terminal</h1>
+          <p class="meta"><time datetime="2026-12-12">2026-12-12</time> <span class="labels">Rust · Tool · Command line · Terminal</span></p>
+        </header>
+        <div class="post-body">
+<p>I wrote a small terminal screensaver in Rust. Original pixel-art toasters with flapping wings, and plain slices of toast, fly from the top-right toward the bottom-left on a black screen. Each cell is a Unicode half-block character, so one character shows two pixels.</p>
+<p><img src="/flying-toasters-demo.gif" alt="Toasters and toast flying across a black terminal" title="Flying toasters running in a terminal"></p>
+<p>It is inspired by the classic After Dark "Flying Toasters" screensaver from Berkeley Systems. The sprites are original, and the project is not affiliated with Berkeley Systems or the After Dark trademark.</p>
+<p>It is a terminal program you start by hand. It does not hook into the OS screensaver or idle detection. You need Rust 1.74 or newer. Press any key, or Ctrl-C, to quit, and it restores the terminal.</p>
+<p>The source is at <a href="https://github.com/miguelabate/flying_toasters">https://github.com/miguelabate/flying_toasters</a>.</p>
+<h2>Install</h2>
+<pre tabindex="0"><code>cargo install --git https://github.com/miguelabate/flying_toasters
+</code></pre>
+<p>That installs a binary named flying-toasters (the crate is not on crates.io, so plain <code>cargo install flying-toasters</code> will not work).</p>
+<h2>Run</h2>
+<pre tabindex="0"><code>flying-toasters
+</code></pre>
+<pre tabindex="0"><code>flying-toasters --toasters 10 --speed 1.5 --fps 30 --toast-ratio 0.5
+</code></pre>
+<p><code>--toasters</code> is how many objects fly (toasters plus toast), <code>--speed</code> multiplies the speed, <code>--fps</code> is the frame rate, and <code>--toast-ratio</code> is the share that are toast (0.0 to 1.0). You can also pass <code>--color truecolor</code> and <code>--seed 42</code>.</p>
+        </div>
+        <nav class="post-nav" aria-label="More posts">
+          <div><a href="/aleka-a-schema-agnostic-protobuf-decoder/">← Aleka: a schema agnostic protobuf decoder</a></div>
+          <div class="newer"></div>
+        </nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>© Miguel Abate · <a href="/index.xml">RSS</a></p>
+    </footer>
+  </div>
+</body>
+</html>
