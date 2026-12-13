@@ -5,8 +5,15 @@
     <link>https://miguelabate.com/post/</link>
     <description>Recent posts by Miguel Abate</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 May 2022 17:30:50 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:45:00 -0500</lastBuildDate>
     <atom:link href="https://miguelabate.com/post/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Flying Toasters in your terminal</title>
+      <link>https://miguelabate.com/flying-toasters-in-your-terminal/</link>
+      <guid>https://miguelabate.com/flying-toasters-in-your-terminal/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:45:00 -0500</pubDate>
+      <description>A small terminal screensaver in Rust: pixel-art toasters with flapping wings and slices of toast flying across a black screen.</description>
+    </item>
     <item>
       <title>Aleka: a schema agnostic protobuf decoder</title>
       <link>https://miguelabate.com/aleka-a-schema-agnostic-protobuf-decoder/</link>
