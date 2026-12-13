@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Flying Toasters in your terminal - Miguel Abate</title>
-  <meta name="description" content="A small terminal screensaver in Rust: pixel-art toasters with flapping wings and slices of toast flying across a black screen.">
+  <meta name="description" content="A small terminal screensaver in Rust: honoring the classic "After Dark" screensaver from Berkeley Systems. This is a pixel-art version of the toasters with flapping wings and slices of toast flying across a black terminal screen.">
   <link rel="canonical" href="https://miguelabate.com/flying-toasters-in-your-terminal/">
   <link rel="alternate" type="application/rss+xml" title="Miguel Abate" href="/index.xml">
   <link rel="stylesheet" href="/css/style.css">
@@ -29,7 +29,8 @@
           <p class="meta"><time datetime="2026-12-12">2026-12-12</time> <span class="labels">Rust · Tool · Command line · Terminal</span></p>
         </header>
         <div class="post-body">
-<p>I wrote a small terminal screensaver in Rust. Original pixel-art toasters with flapping wings, and plain slices of toast, fly from the top-right toward the bottom-left on a black screen. Each cell is a Unicode half-block character, so one character shows two pixels.</p>
+<p>I wrote this toy terminal screensaver in Rust to experiment with AI assisted coding. Used Grok Bot as the agent working on a local home server with OpenCode and OpenRouter. The models used for coding were a mix of Deepseek-v4.1-flash-1017 and Grok 4.7. </p>
+          <p>The pixel art is original, trying to evoke the original screensaver but on a terminal. Each cell is a Unicode half-block character, so one character shows two pixels.</p>
 <p><img src="/flying-toasters-demo.gif" alt="Toasters and toast flying across a black terminal" title="Flying toasters running in a terminal"></p>
 <p>It is inspired by the classic After Dark "Flying Toasters" screensaver from Berkeley Systems. The sprites are original, and the project is not affiliated with Berkeley Systems or the After Dark trademark.</p>
 <p>It is a terminal program you start by hand. It does not hook into the OS screensaver or idle detection. You need Rust 1.74 or newer. Press any key, or Ctrl-C, to quit, and it restores the terminal.</p>
