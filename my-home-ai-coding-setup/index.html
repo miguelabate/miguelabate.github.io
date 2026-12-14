@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My home AI coding setup: an old laptop, opencode and a bot that runs it - Miguel Abate</title>
+  <meta name="description" content="How an old laptop, opencode and my Grok Bot assistants turn a quick message into a pull request.">
+  <link rel="canonical" href="https://miguelabate.com/my-home-ai-coding-setup/">
+  <link rel="alternate" type="application/rss+xml" title="Miguel Abate" href="/index.xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header">
+      <p class="site-name"><a href="/">Miguel Abate</a></p>
+      <nav aria-label="Primary">
+        <ul class="site-nav">
+          <li><a href="/about/">[ ABOUT ]</a></li>
+          <li><a href="/post/">[ POSTS ]</a></li>
+          <li><a href="/links/">[ LINKS ]</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="content">
+      <article>
+        <header class="post-header">
+          <h1 class="page-title">My home AI coding setup: an old laptop, opencode and a bot that runs it</h1>
+          <p class="meta"><time datetime="2026-12-13">2026-12-13</time> <span class="labels">AI · Tools · Home server · opencode</span></p>
+        </header>
+        <div class="post-body">
+          <p>I don't sit in front of an IDE all evening anymore. I hand a task to my Grok Bot assistants from my phone or laptop, an old laptop at home does the coding with opencode, and later a pull request shows up on GitHub for me to review. </p>
+          <h2>The pieces</h2>
+          <ul>
+            <li><strong>The home server:</strong> an old Dell Inspiron laptop that started life as my NAS. It now also runs opencode, plus a local llama model that I can stop when a build needs the memory.</li>
+            <li><strong>opencode:</strong> a coding agent that runs in the terminal. It is set up with two providers: xAI directly (Grok 4.7, using my Grok subscription) and OpenRouter (other, cheaper models such as DeepSeek for lighter jobs).</li>
+            <li><strong>Grok Bot:</strong> my assistants, one bot per project. Each one keeps track of its project, writes a detailed prompt, starts the opencode run on the server, keeps an eye on it, then re-runs the checks itself and opens the PR.</li>
+            <li><strong>GitHub:</strong> everything ends up as a branch and a pull request. Nothing gets merged without me.</li>
+          </ul>
+          <h2>The picture</h2>
+<pre tabindex="0"><code>  [ me: phone / laptop ]
+           |  "write the next milestone"
+           v
+  [ Grok Bot project bot ] --watches--+
+           |  starts run              |
+           v                          |
+  [ home server (old laptop) ] &lt;------+
+     opencode --&gt; xAI (Grok 4.7)
+              --&gt; OpenRouter (other models)
+           |  commits on a branch
+           v
+  [ GitHub ] --&gt; pull request --&gt; I review &amp; merge
+</code></pre>
+          <h2>How a run goes</h2>
+          <ol>
+            <li>I ask for something in a message.</li>
+            <li>The bot writes a detailed prompt.</li>
+            <li>opencode works on its own in the background on the home server.</li>
+            <li>The bot checks on it every so often.</li>
+            <li>When it is done, the bot runs every check itself and opens the pull request.</li>
+          </ol>
+          <h2>A real example</h2>
+          <p>The code of <a href="https://github.com/miguelabate/flying_toasters">flying_toasters</a>, a small terminal screensaver, was developed this way. I wrote about it in <a href="/flying-toasters-in-your-terminal/">Flying Toasters in your terminal</a>.</p>
+          <h2>Why I like it</h2>
+          <ul>
+            <li>I can start real work from anywhere, even from my phone.</li>
+            <li>Long runs happen at home while I do something else, and my main laptop stays free.</li>
+            <li>I can pick the right model for each job: Grok for the heavy lifting, OpenRouter for cheaper or experimental models.</li>
+            <li>An old laptop gets a second life.</li>
+            <li>I keep control: everything comes in as a pull request, secrets stay in environment variables, and the bot verifies the work instead of trusting the agent's word.</li>
+            <li>Each project bot remembers its project, so I don't have to re-explain the context every time.</li>
+          </ul>
+          <p>It feels less like coding and more like running a tiny team, and the team works nights.</p>
+            <p>So I guess I still sit around during evenings in front of my IDE, but now it's more about reviewing code, running it and thinking of ways to maximize its potential. To be honest, sometimes I'm left with a bitter-sweet feeling because of that missing manual coding, but that's for another time to reflect.</p>
+        </div>
+        <nav class="post-nav" aria-label="More posts">
+          <div><a href="/flying-toasters-in-your-terminal/">← Flying Toasters in your terminal</a></div>
+          <div class="newer"></div>
+        </nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>© Miguel Abate · <a href="/index.xml">RSS</a></p>
+    </footer>
+  </div>
+</body>
+</html>
