@@ -30,7 +30,6 @@
         </header>
         <div class="post-body">
           <p>I don't sit in front of an IDE all evening anymore. I hand a task to my Grok Bot assistants from my phone or laptop, an old laptop at home does the coding with opencode, and later a pull request shows up on GitHub for me to review.</p>
-          <p>I still review what comes back, and I still merge it myself. I just don't spend the evening in the editor. The message can come from my phone or from my laptop. The coding happens on the old machine at home.</p>
           <h2>The pieces</h2>
           <ul>
             <li><strong>The home server:</strong> an old Dell Inspiron laptop that started life as my NAS. It now also runs opencode, plus a local llama model that I can stop when a build needs the memory.</li>
@@ -52,7 +51,6 @@
            v
   [ GitHub ] --&gt; pull request --&gt; I review &amp; merge
 </code></pre>
-          <p>A message leaves my phone or laptop. The project bot starts the run and watches it. On the old laptop, opencode goes to xAI for Grok 4.7, or to OpenRouter for other models. Commits land on a branch. GitHub has the pull request, and I review and merge.</p>
           <h2>How a run goes</h2>
           <ol>
             <li>I ask for something in a message.</li>
@@ -61,7 +59,6 @@
             <li>The bot checks on it every so often.</li>
             <li>When it is done, the bot runs every check itself and opens the pull request.</li>
           </ol>
-          <p>I only have to show up for the first step. The rest runs at home: the bot writes the prompt, opencode works in the background, and the bot checks in until it can run the checks itself and open the pull request.</p>
           <h2>A real example</h2>
           <p>The article about Flying Toasters was written this way. I asked for it in a message, opencode on the home server wrote it with Grok 4.7, and it arrived as a pull request. The post is <a href="/flying-toasters-in-your-terminal/">Flying Toasters in your terminal</a>, and the repo is <a href="https://github.com/miguelabate/flying_toasters">flying_toasters</a>.</p>
           <h2>Why I like it</h2>
