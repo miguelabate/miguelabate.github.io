@@ -23,3 +23,7 @@ Posts are plain HTML files. There is no build step.
 The `master` branch is what GitHub Pages publishes to miguelabate.com. Change a branch and merge when the post should go live.
 
 Do not put a phone number, birthday, personal Gmail address, home town, or employer and client names on the site.
+
+## Analytics
+
+`post-template.html` already includes the self-hosted GoatCounter tag (just before `</body>`). Keep it on every new page. It uses no cookies and stores no IPs, so no consent banner is needed.
